@@ -73,7 +73,7 @@ export function splitFileAndPostfix(path: string): {
   return { file, postfix: path.slice(file.length) }
 }
 
-const externalRE = /^(?:[a-z]+:)?\/\//
+const externalRE = /^(?:[a-z][a-z\d+.-]*:)?\/\//i
 export const isExternalUrl = (url: string): boolean => externalRE.test(url)
 
 /**
