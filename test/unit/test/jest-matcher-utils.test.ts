@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { isExternalUrl } from '../../../packages/utils/src/helpers'
+import { isExternalUrl } from '@vitest/utils/helpers'
 
 describe('jest-matcher-utils', () => {
   expect.extend({
